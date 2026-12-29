@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="trayBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#102c6a" />
+      <stop offset="100%" stop-color="#06122e" />
+    </linearGradient>
+    <clipPath id="trayClip">
+      <rect x="8" y="8" width="240" height="240" rx="48" ry="48" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#trayClip)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#trayBg)" />
+    <!-- High-contrast compact yellow top accent bar for 16px/32px readability -->
+    <rect x="8" y="8" width="240" height="44" fill="#e8de16" />
+
+    <!-- Enlarged official Google Material Icons ic:baseline-flight-takeoff -->
+    <g transform="translate(22, 48) scale(8.85)">
+      <path
+        fill="#ffffff"
+        d="M22.07 9.64c-.21-.8-1.04-1.28-1.84-1.06L14.92 10l-6.9-6.43l-1.93.51l4.14 7.17l-4.97 1.33l-1.97-1.54l-1.45.39l2.59 4.49s7.12-1.9 16.57-4.43c.81-.23 1.28-1.05 1.07-1.85"
+      />
+      <rect x="2.2" y="18.8" width="19.6" height="2.4" rx="0.6" fill="#00c3ff" />
+    </g>
+  </g>
+
+  <rect
+    x="8"
+    y="8"
+    width="240"
+    height="240"
+    rx="48"
+    ry="48"
+    fill="none"
+    stroke="#8ac2ff"
+    stroke-opacity="0.38"
+    stroke-width="6"
+  />
+</svg>

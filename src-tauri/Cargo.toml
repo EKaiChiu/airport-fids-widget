@@ -1,0 +1,23 @@
+[package]
+name = "airport-fids-widget"
+version = "1.0.0"
+description = "Compact desktop-bottom Airport FIDS widget (HKG-inspired)"
+license = "MIT"
+repository = "https://github.com/YOUR_USERNAME/airport-fids-widget"
+edition = "2021"
+
+[lib]
+name = "airport_fids_widget_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri-plugin-autostart = "2"
+window-vibrancy = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+chrono = "0.4"

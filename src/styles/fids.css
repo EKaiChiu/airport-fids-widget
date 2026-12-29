@@ -1,0 +1,1152 @@
+:root {
+  /* Default: Classic Hong Kong International Airport (HKG) FIDS tokens */
+  --bg-opacity: 0.9;
+  --surface-rgb: 5, 11, 24;
+  --row-odd-rgb: 13, 37, 105;
+  --row-even-rgb: 8, 25, 74;
+  --row-hover-rgb: 32, 92, 210;
+
+  --hkg-yellow: #d4d926;
+  --hkg-yellow-bright: #e2d422;
+  --hkg-banner-fg: #050b18;
+  --hkg-header-gold: #c9bd28;
+  --hkg-deep-navy: #050b18;
+  --hkg-royal-blue: #0057e7;
+  --hkg-mode-fg: #ffffff;
+  --hkg-row-odd: rgba(var(--row-odd-rgb), var(--bg-opacity));
+  --hkg-row-even: rgba(var(--row-even-rgb), var(--bg-opacity));
+  --hkg-row-hover: rgba(var(--row-hover-rgb), 0.56);
+  --hkg-ter-odd: #00b4ff;
+  --hkg-ter-even: #009ce6;
+  --hkg-ter-fg: #04122b;
+  --hkg-sky: #18b8ff;
+  --hkg-cyan: #18d8ff;
+  --hkg-text: #f0f4ff;
+  --hkg-boarding: #2ce87d;
+  --hkg-delayed: #f5e216;
+  --hkg-cancelled: #ff5a5f;
+  --hkg-divider: rgba(0, 0, 0, 0.35);
+  --menu-bg: #07142e;
+  --menu-item-bg: #0b1f47;
+  --menu-border: rgba(226, 212, 34, 0.72);
+  --ticker-bg: #071533;
+
+  --font-sans: "PingFang SC", "Microsoft YaHei UI", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Bahnschrift", "DIN Alternate", "JetBrains Mono", "Consolas", monospace;
+}
+
+/* Theme: Tokyo Haneda (HND) — deep charcoal + amber LED + phosphor green */
+.hkg-shell[data-theme="hnd"] {
+  --surface-rgb: 14, 15, 18;
+  --row-odd-rgb: 22, 24, 29;
+  --row-even-rgb: 16, 17, 21;
+  --row-hover-rgb: 56, 44, 20;
+  --hkg-yellow: #ff9f0a;
+  --hkg-yellow-bright: #ff9500;
+  --hkg-banner-fg: #140c00;
+  --hkg-header-gold: #ffaa2b;
+  --hkg-deep-navy: #0c0d10;
+  --hkg-royal-blue: #232730;
+  --hkg-mode-fg: #f3f4f6;
+  --hkg-ter-odd: #2a2f3a;
+  --hkg-ter-even: #232730;
+  --hkg-ter-fg: #ffb340;
+  --hkg-sky: #ffaa2b;
+  --hkg-cyan: #30d158;
+  --hkg-text: #f5f5f7;
+  --hkg-boarding: #30d158;
+  --hkg-delayed: #ffb340;
+  --hkg-cancelled: #ff453a;
+  --hkg-divider: rgba(255, 255, 255, 0.06);
+  --menu-bg: #121317;
+  --menu-item-bg: #1c1e24;
+  --menu-border: rgba(255, 159, 10, 0.72);
+  --ticker-bg: #111216;
+}
+
+/* Theme: Frankfurt (FRA) — matte industrial gray + classic yellow + cool slate */
+.hkg-shell[data-theme="fra"] {
+  --surface-rgb: 20, 23, 28;
+  --row-odd-rgb: 31, 36, 43;
+  --row-even-rgb: 24, 28, 34;
+  --row-hover-rgb: 54, 62, 74;
+  --hkg-yellow: #ffd100;
+  --hkg-yellow-bright: #f5c900;
+  --hkg-banner-fg: #14171c;
+  --hkg-header-gold: #c9d1dc;
+  --hkg-deep-navy: #14171c;
+  --hkg-royal-blue: #2a313b;
+  --hkg-mode-fg: #eef2f6;
+  --hkg-ter-odd: #4a5568;
+  --hkg-ter-even: #3d4656;
+  --hkg-ter-fg: #f8fafc;
+  --hkg-sky: #b8c2cf;
+  --hkg-cyan: #cbd5e1;
+  --hkg-text: #f1f5f9;
+  --hkg-boarding: #22c55e;
+  --hkg-delayed: #ffd100;
+  --hkg-cancelled: #ef4444;
+  --hkg-divider: rgba(255, 255, 255, 0.07);
+  --menu-bg: #171b21;
+  --menu-item-bg: #232933;
+  --menu-border: rgba(255, 209, 0, 0.72);
+  --ticker-bg: #151920;
+}
+
+/* Theme: Pure Black OLED — high contrast #000000 + sharp yellow/white */
+.hkg-shell[data-theme="oled"] {
+  --surface-rgb: 0, 0, 0;
+  --row-odd-rgb: 10, 10, 10;
+  --row-even-rgb: 0, 0, 0;
+  --row-hover-rgb: 38, 38, 38;
+  --hkg-yellow: #facc15;
+  --hkg-yellow-bright: #facc15;
+  --hkg-banner-fg: #000000;
+  --hkg-header-gold: #facc15;
+  --hkg-deep-navy: #000000;
+  --hkg-royal-blue: #141414;
+  --hkg-mode-fg: #ffffff;
+  --hkg-ter-odd: #1f1f1f;
+  --hkg-ter-even: #141414;
+  --hkg-ter-fg: #facc15;
+  --hkg-sky: #e5e7eb;
+  --hkg-cyan: #38bdf8;
+  --hkg-text: #ffffff;
+  --hkg-boarding: #00e676;
+  --hkg-delayed: #facc15;
+  --hkg-cancelled: #ff5252;
+  --hkg-divider: rgba(255, 255, 255, 0.1);
+  --menu-bg: #050505;
+  --menu-item-bg: #141414;
+  --menu-border: rgba(250, 204, 21, 0.8);
+  --ticker-bg: #000000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html,
+body,
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: transparent !important;
+  font-family: var(--font-sans);
+  color: var(--hkg-text);
+}
+
+/* Razor-sharp 2px container, zero white border, seamless on dark wallpapers */
+.hkg-shell {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  border-radius: 2px;
+  border: none;
+  background: rgba(var(--surface-rgb), var(--bg-opacity));
+  overflow: hidden;
+}
+
+.hkg-shell.is-solid {
+  --bg-opacity: 1 !important;
+  background: rgb(var(--surface-rgb));
+}
+
+/* Layer 1: Top 3-segment bar (28px) */
+.hkg-topbar {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 clamp(28px, 11vh, 36px);
+  height: clamp(28px, 11vh, 36px);
+  display: flex;
+  align-items: stretch;
+  cursor: default;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.55);
+}
+
+.hkg-topbar.is-unlocked {
+  cursor: grab;
+}
+
+.hkg-topbar.is-unlocked:active {
+  cursor: grabbing;
+}
+
+.top-mode-btn {
+  flex: 0 0 clamp(52px, 14vw, 68px);
+  width: clamp(52px, 14vw, 68px);
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 2.9vw, 13.5px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: filter 0.14s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.top-mode-btn:hover {
+  filter: brightness(1.1);
+}
+
+.top-mode-btn.is-dep {
+  background: var(--hkg-royal-blue);
+  color: var(--hkg-mode-fg);
+  border-right: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+.top-mode-btn.is-dep.is-active {
+  background: var(--hkg-yellow);
+  color: var(--hkg-banner-fg);
+}
+
+.top-mode-btn.is-arr {
+  background: var(--hkg-royal-blue);
+  color: var(--hkg-mode-fg);
+  border-left: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+.top-mode-btn.is-arr.is-active {
+  background: var(--hkg-yellow);
+  color: var(--hkg-banner-fg);
+}
+
+.mode-iso-icon {
+  width: clamp(19px, 4.8vw, 23px);
+  height: clamp(19px, 4.8vw, 23px);
+  display: block;
+}
+
+.top-airport-banner {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  background: var(--hkg-yellow-bright);
+  color: var(--hkg-banner-fg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 3vw, 15px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: filter 0.14s ease;
+}
+
+.top-airport-banner:hover {
+  filter: brightness(1.06);
+}
+
+.top-airport-banner:active {
+  filter: brightness(0.96);
+}
+
+.banner-chevron {
+  position: absolute;
+  right: 5px;
+  width: 10px;
+  height: 10px;
+  color: var(--hkg-banner-fg);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.top-airport-banner:hover .banner-chevron {
+  opacity: 0.62;
+}
+
+.banner-chevron.is-open {
+  opacity: 0.88 !important;
+  transform: rotate(180deg);
+}
+
+/* In-window FIDS dropdown airport picker (2 cols × 5 rows, fits even 380×250 with zero scroll) */
+.airport-menu-backdrop {
+  position: absolute;
+  top: clamp(28px, 11vh, 36px);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(3, 8, 20, 0.72);
+  z-index: 20;
+  animation: ap-fade-in 0.14s ease;
+}
+
+.airport-menu-panel {
+  position: absolute;
+  top: calc(clamp(28px, 11vh, 36px) + 5px);
+  left: 8px;
+  right: 8px;
+  max-height: calc(100vh - clamp(28px, 11vh, 36px) - 12px);
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 6px;
+  background: var(--menu-bg);
+  border: 1px solid var(--menu-border);
+  border-radius: 2px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.68);
+  z-index: 21;
+  animation: ap-drop-in 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.airport-menu-panel::-webkit-scrollbar {
+  width: 4px;
+}
+
+.airport-menu-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.airport-menu-panel::-webkit-scrollbar-thumb {
+  background: rgba(24, 184, 255, 0.35);
+  border-radius: 2px;
+}
+
+.airport-menu-item {
+  height: clamp(29px, 12.2vh, 38px);
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--menu-item-bg);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+  color: #e6eefc;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  min-width: 0;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.airport-menu-item:hover {
+  background: #133470;
+  border-color: rgba(24, 184, 255, 0.65);
+}
+
+.airport-menu-item.is-active {
+  background: #162f60;
+  border-color: var(--hkg-yellow-bright);
+  color: var(--hkg-yellow-bright);
+}
+
+.airport-menu-item .ap-code {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 2.8vw, 13px);
+  font-weight: 800;
+  color: var(--hkg-yellow-bright);
+  letter-spacing: 0.04em;
+}
+
+.airport-menu-item .ap-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+  font-size: clamp(10.5px, 2.6vw, 12.5px);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@keyframes ap-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ap-drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Top-bar LED broadcast ticker: solid opaque theme surface, exact topbar height, WAAPI driven */
+.status-alert-banner {
+  --alert-accent: #facc15;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: clamp(28px, 11vh, 36px);
+  display: flex;
+  align-items: center;
+  background: var(--ticker-bg);
+  border-top: 3px solid var(--alert-accent);
+  border-left: 3px solid var(--alert-accent);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+  z-index: 15;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.status-alert-banner.is-boarding {
+  --alert-accent: #00d964;
+}
+
+.status-alert-banner.is-final_call {
+  --alert-accent: #facc15;
+}
+
+.status-alert-banner.is-gate_closed {
+  --alert-accent: #f97316;
+}
+
+.status-alert-banner.is-departed {
+  --alert-accent: #38bdf8;
+}
+
+.status-alert-banner.is-delayed {
+  --alert-accent: #f59e0b;
+}
+
+.status-alert-banner.is-cancelled {
+  --alert-accent: #ff5a5f;
+}
+
+.status-alert-track {
+  min-width: 100%;
+  width: max-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 14px;
+  white-space: nowrap;
+  will-change: transform;
+  transform: translateX(100%);
+}
+
+.status-alert-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--alert-accent);
+  flex-shrink: 0;
+}
+
+.status-alert-text {
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 2.95vw, 13.5px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #f4f8ff;
+  white-space: nowrap;
+}
+
+.hkg-infobar {
+  flex: 0 0 clamp(20px, 8vh, 26px);
+  height: clamp(20px, 8vh, 26px);
+  background: var(--hkg-deep-navy);
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.info-date {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(10.5px, 2.7vw, 13px);
+  font-weight: 600;
+  color: var(--hkg-sky);
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.info-right {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.info-clock {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(11px, 2.8vw, 13.5px);
+  font-weight: 600;
+  color: var(--hkg-sky);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.info-live {
+  font-family: var(--font-mono);
+  font-size: clamp(9.5px, 2.3vw, 11.5px);
+  font-weight: 800;
+  color: var(--hkg-yellow-bright);
+  letter-spacing: 0.08em;
+  animation: live-breathe 3s ease-in-out infinite;
+}
+
+.info-live.is-cache {
+  color: #60a5fa;
+  animation: none;
+  opacity: 0.9;
+}
+
+.info-live.is-sim {
+  color: rgba(148, 163, 184, 0.58);
+  animation: none;
+}
+
+@keyframes live-breathe {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.42;
+  }
+}
+
+/* Layer 3: Compact 5-column header (NO GATE column) */
+.hkg-colhead {
+  flex: 0 0 clamp(18px, 7vh, 22px);
+  height: clamp(18px, 7vh, 22px);
+  background: var(--hkg-deep-navy);
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.6);
+  font-size: clamp(9.5px, 2.3vw, 11.5px);
+  font-weight: 700;
+  color: var(--hkg-header-gold);
+  letter-spacing: 0.03em;
+}
+
+/* Exact 5-column widths: 16% | 22% | 11% | 25% | 26% */
+.col-time {
+  width: 16%;
+  flex: 0 0 16%;
+  padding-left: 6px;
+  text-align: left;
+}
+
+.col-flight {
+  width: 22%;
+  flex: 0 0 22%;
+  padding-left: 4px;
+  text-align: left;
+}
+
+/* Align FLIGHT/航班 header text with flight number first char (4px + 15px slot + 6px gap = 25px) */
+.hkg-colhead .col-flight {
+  padding-left: 25px;
+}
+
+.hkg-shell[data-logo-style="hidden"] .hkg-colhead .col-flight {
+  padding-left: 4px;
+}
+
+.col-ter {
+  width: 11%;
+  flex: 0 0 11%;
+  text-align: center;
+}
+
+.col-dest {
+  width: 25%;
+  flex: 0 0 25%;
+  padding-left: 8px;
+  text-align: left;
+}
+
+.col-status {
+  width: 26%;
+  flex: 0 0 26%;
+  padding: 0 4px;
+  text-align: center;
+}
+
+/* Layer 4: High-density 8-row locked equal-height flight board */
+.hkg-rows {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: repeat(8, 1fr);
+  overflow: hidden;
+}
+
+.hkg-row {
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--hkg-divider);
+  transition: background-color 0.14s ease;
+  opacity: 0;
+  animation: hkg-row-fade 0.24s ease forwards;
+}
+
+.hkg-row.is-empty {
+  opacity: 1;
+  animation: none;
+}
+
+.hkg-row.is-empty:hover {
+  background: inherit;
+}
+
+.hkg-row.is-empty.is-odd:hover {
+  background: var(--hkg-row-odd);
+}
+
+.hkg-row.is-empty.is-even:hover {
+  background: var(--hkg-row-even);
+}
+
+.hkg-empty-overlay {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(11px, 2.7vw, 13px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(148, 163, 184, 0.72);
+}
+
+.hkg-empty-overlay .slot-flip {
+  text-align: center;
+}
+
+.hkg-row:last-child {
+  border-bottom: none;
+}
+
+.hkg-row.is-odd {
+  background: var(--hkg-row-odd);
+}
+
+.hkg-row.is-even {
+  background: var(--hkg-row-even);
+}
+
+.hkg-row:hover {
+  background: var(--hkg-row-hover);
+}
+
+@keyframes hkg-row-fade {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hkg-row .col-time,
+.hkg-row .col-flight,
+.hkg-row .col-dest,
+.hkg-row .col-status {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.hkg-row .col-time {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(11px, 2.8vw, 14px);
+  font-weight: 600;
+  color: var(--hkg-text);
+  letter-spacing: 0.02em;
+}
+
+.hkg-row .col-flight {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(10.5px, 2.7vw, 13.5px);
+  font-weight: 600;
+  color: var(--hkg-text);
+  letter-spacing: 0.01em;
+}
+
+/* Decoupled stationary alliance icon slot (15px + 6px gap = 21px -> aligns with 25px header) */
+.flight-cell-layout {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+}
+
+.alliance-slot {
+  position: relative;
+  width: 15px;
+  height: 15px;
+  margin-right: 6px;
+  flex: 0 0 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alliance-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.alliance-layer.is-icon-exit {
+  pointer-events: none;
+  animation: alliance-exit 400ms ease forwards;
+}
+
+.alliance-layer.is-icon-enter {
+  animation: alliance-enter 400ms ease forwards;
+}
+
+.alliance-layer.is-icon-cross-out {
+  pointer-events: none;
+  animation: alliance-cross-out 400ms ease forwards;
+}
+
+.alliance-layer.is-icon-cross-in {
+  animation: alliance-cross-in 400ms ease forwards;
+}
+
+@keyframes alliance-exit {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+}
+
+@keyframes alliance-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes alliance-cross-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes alliance-cross-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.alliance-slot img.alliance-img {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+}
+
+.alliance-slot img.alliance-img.is-mono {
+  filter: grayscale(1) brightness(1.35) contrast(1.15);
+  opacity: 0.85;
+}
+
+/* Text-only micro-slide codeshare viewport (±16px + fade, zero row reflow) */
+.flight-text-viewport {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.flight-text-static {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flight-text-item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.flight-text-item.is-slide-out {
+  pointer-events: none;
+  animation: flight-text-slide-out 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.flight-text-item.is-slide-in {
+  animation: flight-text-slide-in 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes flight-text-slide-out {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(-16px);
+    opacity: 0;
+  }
+}
+
+@keyframes flight-text-slide-in {
+  from {
+    transform: translateX(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Signature cyan vertical Terminal anchor band */
+.hkg-row .col-ter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: clamp(10.5px, 2.7vw, 13.5px);
+  font-weight: 800;
+  color: var(--hkg-ter-fg);
+  letter-spacing: 0.02em;
+}
+
+.hkg-row.is-odd:not(.is-empty) .col-ter {
+  background: var(--hkg-ter-odd);
+}
+
+.hkg-row.is-even:not(.is-empty) .col-ter {
+  background: var(--hkg-ter-even);
+}
+
+.hkg-row .col-dest {
+  font-size: clamp(11px, 2.8vw, 14px);
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.hkg-row .col-status {
+  justify-content: center;
+  font-size: clamp(10.5px, 2.6vw, 13px);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.status-none,
+.status-est {
+  color: var(--hkg-cyan);
+}
+
+.status-arrived {
+  color: var(--hkg-boarding);
+}
+
+/* Solid industrial blocks for BOARDING and FINAL CALL (centered, flip with text, vivid brightness pulse) */
+.status-boarding .slot-flip,
+.status-final_call .slot-flip {
+  justify-items: center;
+}
+
+.status-boarding .slot-layer,
+.status-final_call .slot-layer {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  border-radius: 2px;
+  font-weight: 800;
+  white-space: nowrap;
+  color: #061124;
+  letter-spacing: 0.02em;
+}
+
+.status-boarding .slot-layer {
+  background: #00d964;
+}
+
+.status-final_call .slot-layer {
+  background: #facc15;
+  font-size: clamp(9.5px, 2.35vw, 11.5px);
+}
+
+.status-final_call .slot-layer.is-active {
+  animation: final-call-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes final-call-pulse {
+  0%,
+  100% {
+    filter: brightness(1.06);
+  }
+  50% {
+    filter: brightness(0.86);
+  }
+}
+
+.status-gate_closed {
+  color: rgba(251, 146, 60, 0.85);
+}
+
+.status-departed {
+  color: rgba(148, 163, 184, 0.68);
+}
+
+.status-landing {
+  color: var(--hkg-cyan);
+}
+
+.status-delayed {
+  color: var(--hkg-delayed);
+}
+
+.status-cancelled {
+  color: var(--hkg-cancelled);
+}
+
+.status-scheduled {
+  color: #b6d4ff;
+}
+
+/* 3D Vertical Slot-Flip Bilingual Cascade Engine (Zero Jitter) */
+.slot-flip {
+  position: relative;
+  display: inline-grid;
+  align-items: center;
+  width: 100%;
+  height: clamp(18px, 7vh, 24px);
+  line-height: clamp(18px, 7vh, 24px);
+  overflow: hidden;
+  perspective: 220px;
+}
+
+.top-airport-banner .slot-flip,
+.top-mode-btn .slot-flip {
+  height: clamp(20px, 8vh, 26px);
+  line-height: clamp(20px, 8vh, 26px);
+}
+
+.hkg-colhead .slot-flip {
+  height: clamp(16px, 6vh, 20px);
+  line-height: clamp(16px, 6vh, 20px);
+}
+
+.slot-layer {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  backface-visibility: hidden;
+  transform-origin: center center;
+  transition:
+    transform 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--row-index, 0) * 35ms);
+}
+
+.slot-layer.is-active {
+  transform: translateY(0%) rotateX(0deg);
+  opacity: 1;
+}
+
+.slot-layer.is-exit-up {
+  transform: translateY(-100%) rotateX(45deg);
+  opacity: 0;
+}
+
+.slot-layer.is-enter-down {
+  transform: translateY(100%) rotateX(-45deg);
+  opacity: 0;
+}
+
+.col-ter .slot-flip,
+.top-mode-btn .slot-flip,
+.top-airport-banner .slot-flip {
+  text-align: center;
+}
+
+.col-status .slot-flip {
+  text-align: center;
+  justify-items: center;
+}
+
+/* =====================================================================
+ * Theme-level layout skeletons (`classic` | `split-flap` | `atc`)
+ * ===================================================================== */
+
+/* Layout: split-flap — retro mechanical board with center split seam & muted badges */
+.hkg-shell[data-layout="split-flap"] .hkg-row {
+  position: relative;
+  border-bottom: 1.5px solid rgba(0, 0, 0, 0.78);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.hkg-shell[data-layout="split-flap"] .hkg-row::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.48);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04);
+  z-index: 2;
+}
+
+.hkg-shell[data-layout="split-flap"] .hkg-row:not(.is-empty) .col-time,
+.hkg-shell[data-layout="split-flap"] .hkg-row:not(.is-empty) .col-flight,
+.hkg-shell[data-layout="split-flap"] .hkg-row:not(.is-empty) .col-dest {
+  border-right: 1px solid rgba(0, 0, 0, 0.42);
+}
+
+.hkg-shell[data-layout="split-flap"] .hkg-row:not(.is-empty) .col-ter {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--hkg-yellow-bright);
+  border-right: 1px solid rgba(0, 0, 0, 0.42);
+}
+
+.hkg-shell[data-layout="split-flap"] .status-boarding .slot-layer,
+.hkg-shell[data-layout="split-flap"] .status-final_call .slot-layer {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid currentColor;
+  padding: 0 5px;
+  animation: none;
+}
+
+.hkg-shell[data-layout="split-flap"] .status-boarding .slot-layer {
+  color: var(--hkg-boarding);
+}
+
+.hkg-shell[data-layout="split-flap"] .status-final_call .slot-layer {
+  color: var(--hkg-yellow-bright);
+}
+
+/* Layout: atc — minimalist aviation teletype/terminal (no large fills, hairline grid, monospace) */
+.hkg-shell[data-layout="atc"] .hkg-topbar {
+  border-bottom: 1px solid var(--hkg-yellow-bright);
+}
+
+.hkg-shell[data-layout="atc"] .top-airport-banner {
+  background: rgb(var(--surface-rgb));
+  color: var(--hkg-yellow-bright);
+  letter-spacing: 0.1em;
+}
+
+.hkg-shell[data-layout="atc"] .top-mode-btn {
+  background: rgb(var(--surface-rgb));
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.hkg-shell[data-layout="atc"] .top-mode-btn.is-active {
+  background: rgb(var(--surface-rgb));
+  color: var(--hkg-yellow-bright);
+  box-shadow: inset 0 -2px 0 var(--hkg-yellow-bright);
+}
+
+.hkg-shell[data-layout="atc"] .hkg-row.is-odd,
+.hkg-shell[data-layout="atc"] .hkg-row.is-even {
+  background: rgba(var(--surface-rgb), var(--bg-opacity));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hkg-shell[data-layout="atc"] .hkg-row:not(.is-empty) .col-ter {
+  background: transparent;
+  color: var(--hkg-sky);
+  font-weight: 700;
+}
+
+.hkg-shell[data-layout="atc"] .status-boarding .slot-layer,
+.hkg-shell[data-layout="atc"] .status-final_call .slot-layer {
+  background: transparent;
+  padding: 0;
+  animation: none;
+}
+
+.hkg-shell[data-layout="atc"] .status-boarding .slot-layer {
+  color: var(--hkg-boarding);
+}
+
+.hkg-shell[data-layout="atc"] .status-final_call .slot-layer {
+  color: var(--hkg-yellow-bright);
+}
+
+.hkg-shell[data-layout="atc"] .hkg-row .col-dest,
+.hkg-shell[data-layout="atc"] .hkg-row .col-status {
+  font-family: var(--font-mono);
+}
+
+/* Fullscreen Auto-Sleep: freeze ALL animations & transitions without hiding window */
+.hkg-shell[data-sleeping="true"],
+.hkg-shell[data-sleeping="true"] * {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
