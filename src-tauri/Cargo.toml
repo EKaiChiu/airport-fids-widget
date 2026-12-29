@@ -3,7 +3,7 @@ name = "airport-fids-widget"
 version = "1.0.0"
 description = "Compact desktop-bottom Airport FIDS widget (HKG-inspired)"
 license = "MIT"
-repository = "https://github.com/YOUR_USERNAME/airport-fids-widget"
+repository = "https://github.com/EKaiChiu/airport-fids-widget"
 edition = "2021"
 
 [lib]

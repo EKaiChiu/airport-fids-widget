@@ -3183,7 +3183,7 @@ fn open_repo_url() -> Result<(), String> {
     #[cfg(target_os = "windows")]
     {
         std::process::Command::new("explorer.exe")
-            .arg("https://github.com/YOUR_USERNAME/airport-fids-widget")
+            .arg("https://github.com/EKaiChiu/airport-fids-widget")
             .spawn()
             .map_err(|e| e.to_string())?;
     }

@@ -47,7 +47,7 @@
 
 ### 方式一：直接下载（推荐）
 
-前往 [Releases](https://github.com/YOUR_USERNAME/airport-fids-widget/releases) 下载对应文件：
+前往 [Releases](https://github.com/EKaiChiu/airport-fids-widget/releases) 下载对应文件：
 
 - **安装包**：`Airport FIDS_1.0.0_x64-setup.exe`
 - **绿色免安装版**：`airport-fids-widget.exe`

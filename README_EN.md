@@ -47,7 +47,7 @@ A compact, classic airport FIDS flight board widget for your Windows desktop.
 
 ### Option 1: Download Release (Recommended)
 
-Grab the latest build from [Releases](https://github.com/YOUR_USERNAME/airport-fids-widget/releases):
+Grab the latest build from [Releases](https://github.com/EKaiChiu/airport-fids-widget/releases):
 
 - **Installer**: `Airport FIDS_1.0.0_x64-setup.exe`
 - **Portable**: `airport-fids-widget.exe`
